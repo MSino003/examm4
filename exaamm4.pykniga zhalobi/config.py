@@ -1,0 +1,3 @@
+DATABASE_URL = "sqlite+aiosqlite:///db.sqlite3"
+BOT_TOKEN = "7944999663:AAG17kQEdMvzWXRV8nH_Zi5JI4nb5v7FwXI"
+ADMIN_ID = 1047776062
